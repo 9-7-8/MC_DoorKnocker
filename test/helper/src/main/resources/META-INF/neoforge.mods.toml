@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+[[mods]]
+modId="dktest"
+version="0.0.1"
+displayName="Door Knocker port test helper (never ships)"
+[[dependencies.dktest]]
+modId="door_knocker"
+type="required"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
