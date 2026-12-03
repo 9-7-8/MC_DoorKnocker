@@ -1,0 +1,128 @@
+{
+  "knock1": {
+    "subtitle": "subtitles.door_knocker.knock",
+    "sounds": [
+      {
+        "name": "door_knocker:knock1",
+        "stream": false
+      }
+    ]
+  },
+  "knock2": {
+    "subtitle": "subtitles.door_knocker.knock",
+    "sounds": [
+      {
+        "name": "door_knocker:knock2",
+        "stream": false
+      }
+    ]
+  },
+  "knock3": {
+    "subtitle": "subtitles.door_knocker.knock",
+    "sounds": [
+      {
+        "name": "door_knocker:knock3",
+        "stream": false
+      }
+    ]
+  },
+  "knock4": {
+    "subtitle": "subtitles.door_knocker.knock",
+    "sounds": [
+      {
+        "name": "door_knocker:knock4",
+        "stream": false
+      }
+    ]
+  },
+  "knock5": {
+    "subtitle": "subtitles.door_knocker.knock",
+    "sounds": [
+      {
+        "name": "door_knocker:knock5",
+        "stream": false
+      }
+    ]
+  },
+  "door_open1": {
+    "subtitle": "subtitles.door_knocker.door_open",
+    "sounds": [
+      {
+        "name": "door_knocker:door_open1",
+        "stream": false
+      }
+    ]
+  },
+  "door_open2": {
+    "subtitle": "subtitles.door_knocker.door_open",
+    "sounds": [
+      {
+        "name": "door_knocker:door_open2",
+        "stream": false
+      }
+    ]
+  },
+  "door_open3": {
+    "subtitle": "subtitles.door_knocker.door_open",
+    "sounds": [
+      {
+        "name": "door_knocker:door_open3",
+        "stream": false
+      }
+    ]
+  },
+  "door_open4": {
+    "subtitle": "subtitles.door_knocker.door_open",
+    "sounds": [
+      {
+        "name": "door_knocker:door_open4",
+        "stream": false
+      }
+    ]
+  },
+  "door_open5": {
+    "subtitle": "subtitles.door_knocker.door_open",
+    "sounds": [
+      {
+        "name": "door_knocker:door_open5",
+        "stream": false
+      }
+    ]
+  },
+  "door_open6": {
+    "subtitle": "subtitles.door_knocker.door_open",
+    "sounds": [
+      {
+        "name": "door_knocker:door_open6",
+        "stream": false
+      }
+    ]
+  },
+  "trapdoor_open1": {
+    "subtitle": "subtitles.door_knocker.trapdoor_open",
+    "sounds": [
+      {
+        "name": "door_knocker:trapdoor_open1",
+        "stream": false
+      }
+    ]
+  },
+  "trapdoor_open2": {
+    "subtitle": "subtitles.door_knocker.trapdoor_open",
+    "sounds": [
+      {
+        "name": "door_knocker:trapdoor_open2",
+        "stream": false
+      }
+    ]
+  },
+  "trapdoor_open3": {
+    "subtitle": "subtitles.door_knocker.trapdoor_open",
+    "sounds": [
+      {
+        "name": "door_knocker:trapdoor_open3",
+        "stream": false
+      }
+    ]
+  }
+}
