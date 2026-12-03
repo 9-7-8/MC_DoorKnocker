@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="Academic Free License v3.0"
+[[mods]]
+modId="door_knocker"
+version="1.3-port.1"
+displayName="Door Knocker (Horror)"
+authors="Apelsinpro2009 (original); unofficial 26.1.2 port"
+credits="All code, sounds and translations by Apelsinpro2009. Licence text and modification notice: META-INF/LICENSE-door_knocker.txt"
+displayURL="https://modrinth.com/mod/door_knocker"
+description='''Atmospheric knocking and unexpected openings of doors and trapdoors.
+
+Unofficial NeoForge 26.1.2 port of Door_Knocker 1.3 by Apelsinpro2009, licensed Academic Free License v3.0 (Modrinth lists MIT). Not made or endorsed by the author. Port defaults: knocking only - door openChance 0.0 and trapdoors disabled.'''
+[[dependencies.door_knocker]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2,26.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.door_knocker]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2,26.2)"
+ordering="NONE"
+side="BOTH"
